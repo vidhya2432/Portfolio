@@ -1,0 +1,255 @@
+/* ==========================================
+        RESPONSIVE DESIGN
+========================================== */
+
+/* Large Laptop */
+@media (max-width: 1200px){
+
+    section{
+        padding:90px 6%;
+    }
+
+    .hero{
+        gap:50px;
+    }
+
+}
+
+/* Laptop */
+@media (max-width: 992px){
+
+    .hero{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+        padding-top:120px;
+
+    }
+
+    .hero-content{
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .hero-content h1{
+
+        font-size:55px;
+
+    }
+
+    .hero-content h2{
+
+        font-size:28px;
+
+    }
+
+    .image-box{
+
+        width:320px;
+
+        height:320px;
+
+    }
+
+    .about-container{
+
+        flex-direction:column;
+
+    }
+
+    .contact-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/* Tablet */
+@media (max-width:768px){
+
+    .menu-btn{
+
+        display:block;
+
+        color:white;
+
+    }
+
+    .nav-links{
+
+        position:absolute;
+
+        top:100%;
+
+        right:-100%;
+
+        width:250px;
+
+        background:#161b22;
+
+        flex-direction:column;
+
+        padding:30px;
+
+        transition:.4s;
+
+        border-radius:15px;
+
+    }
+
+    .nav-links.active{
+
+        right:20px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:42px;
+
+    }
+
+    .hero-content h2{
+
+        font-size:22px;
+
+    }
+
+    .typing{
+
+        font-size:22px;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .skills-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .project-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .certificate-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .about-info{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/* Mobile */
+@media (max-width:576px){
+
+    section{
+
+        padding:70px 20px;
+
+    }
+
+    .section-title h2{
+
+        font-size:32px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:34px;
+
+    }
+
+    .hero-content h2{
+
+        font-size:18px;
+
+    }
+
+    .typing{
+
+        font-size:18px;
+
+    }
+
+    .image-box{
+
+        width:260px;
+
+        height:260px;
+
+    }
+
+    .skills-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .timeline::before{
+
+        left:20px;
+
+    }
+
+    .timeline-item{
+
+        width:100%;
+
+        padding-left:60px;
+
+        padding-right:0;
+
+        text-align:left !important;
+
+        left:0 !important;
+
+    }
+
+    .timeline-dot{
+
+        left:10px !important;
+
+        right:auto;
+
+    }
+
+    .footer-icons{
+
+        flex-wrap:wrap;
+
+    }
+
+}
