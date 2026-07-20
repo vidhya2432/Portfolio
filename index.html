@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vidhya M — B.Tech AI & Data Science student, Frontend Developer, and UI/UX Designer building intelligent web experiences.">
+    <meta name="keywords" content="AI, Data Science, Frontend Developer, Portfolio, Vidhya M">
+    <meta name="author" content="Vidhya M">
+    <meta property="og:title" content="Vidhya M | AI & Data Science Portfolio">
+    <meta property="og:description" content="Portfolio showcasing AI projects, frontend development, and design work.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0a0e17">
+
+    <title>Vidhya M | AI & Data Science Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <p>Loading portfolio...</p>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scrollProgress"></div>
+    </div>
+
+    <!-- Particle Background -->
+    <div id="particles-js" aria-hidden="true"></div>
+    <div class="mesh-bg" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#home" class="logo" aria-label="Vidhya.dev home">
+                <span class="logo-bracket">&lt;/&gt;</span>
+                <span>Vidhya.dev</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#stats">Stats</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark theme">
+                    <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                </button>
+                <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="hero-content" data-aos="fade-up">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Vidhya <span class="gradient-text">M</span></h1>
+                <p class="hero-role">B.Tech AI &amp; Data Science Student</p>
+                <div class="typing" aria-live="polite">
+                    <span id="typing-text"></span>
+                </div>
+                <p class="hero-desc">
+                    I design modern interfaces and build intelligent applications at the intersection of
+                    AI, frontend engineering, and human-centered design.
+                </p>
+                <div class="hero-buttons">
+                    <a href="assets/Updated%20Resume.pdf" class="btn btn-primary" download="Vidhya_M_Resume.pdf">
+                        <i class="fa-solid fa-download" aria-hidden="true"></i>
+                        Download Resume
+                    </a>
+                    <a href="#projects" class="btn btn-outline">View Projects</a>
+                    <a href="#contact" class="btn btn-ghost">Contact Me</a>
+                </div>
+                <div class="social-icons">
+                    <a href="https://github.com/vidhya2432?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/vidhya-manikandan-1b0a953b0?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://leetcode.com/u/Vidhya-24/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">
+                        <i class="fa-solid fa-code" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:vidhyamani24@gmail.com" aria-label="Email">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="150">
+                <div class="hero-image-ring">
+                    <div class="hero-avatar" role="img" aria-label="Vidhya M profile photo">
+                        <span>VM</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="stats-bar" aria-label="Quick statistics">
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="fade-up">
+                    <span class="stat-number" data-count="8.37" data-decimal="true">0</span>
+                    <span class="stat-label">CGPA</span>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                    <span class="stat-number" data-count="12">0</span>
+                    <span class="stat-label">Projects Built</span>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                    <span class="stat-number" data-count="5">0</span>
+                    <span class="stat-label">Certifications</span>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                    <span class="stat-number" data-count="2">0</span>
+                    <span class="stat-label">Hackathon Wins</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="about section">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">About Me</span>
+                <h2>Building the future with code &amp; creativity</h2>
+                <p class="section-subtitle">A passionate student exploring AI, design, and full-stack development.</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-visual" data-aos="fade-right">
+                    <div class="about-card glass">
+                        <div class="about-avatar" aria-hidden="true">VM</div>
+                        <div class="about-highlights">
+                            <span><i class="fa-solid fa-location-dot"></i> Tamil Nadu, India</span>
+                            <span><i class="fa-solid fa-graduation-cap"></i> B.Tech AI &amp; DS</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content" data-aos="fade-left">
+                    <h3>AI &amp; Data Science Student</h3>
+                    <p>
+                        I'm <strong>Vidhya M</strong>, a B.Tech Artificial Intelligence &amp; Data Science student at
+                        KGiSL Institute of Technology. I love turning complex problems into elegant digital experiences.
+                    </p>
+                    <p>
+                        From machine learning pipelines to pixel-perfect interfaces, I focus on building products that
+                        are both intelligent and intuitive.
+                    </p>
+
+                    <dl class="about-info">
+                        <div><dt>Name</dt><dd>Vidhya M</dd></div>
+                        <div><dt>Degree</dt><dd>B.Tech AI &amp; DS</dd></div>
+                        <div><dt>College</dt><dd>KGiSL Institute of Technology</dd></div>
+                        <div><dt>CGPA</dt><dd>8.37</dd></div>
+                        <div><dt>Email</dt><dd><a href="mailto:vidhyamani24@gmail.com">vidhyamani24@gmail.com</a></dd></div>
+                        <div><dt>Location</dt><dd>Tamil Nadu, India</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="skills section">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Skills</span>
+                <h2>Technical expertise</h2>
+                <p class="section-subtitle">Tools and technologies I use to bring ideas to life.</p>
+            </div>
+
+            <div class="skill-categories">
+                <article class="skill-category glass" data-aos="fade-up">
+                    <h3><i class="fa-solid fa-code"></i> Frontend</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-meta"><span>HTML / CSS</span><span>90%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="90"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-meta"><span>JavaScript</span><span>75%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="75"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-meta"><span>React</span><span>60%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="60"></div></div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-category glass" data-aos="fade-up" data-aos-delay="100">
+                    <h3><i class="fa-solid fa-brain"></i> AI &amp; Data</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-meta"><span>Python</span><span>85%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="85"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-meta"><span>Machine Learning</span><span>75%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="75"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-meta"><span>SQL / Data Analysis</span><span>70%</span></div>
+                            <div class="progress"><div class="progress-bar" data-width="70"></div></div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="skill-category glass" data-aos="fade-up" data-aos-delay="200">
+                    <h3><i class="fa-solid fa-pen-ruler"></i> Design &amp; Tools</h3>
+                    <div class="skills-pills">
+                        <span class="skill-pill"><i class="fab fa-figma"></i> Figma</span>
+                        <span class="skill-pill"><i class="fab fa-git-alt"></i> Git</span>
+                        <span class="skill-pill"><i class="fab fa-java"></i> Java</span>
+                        <span class="skill-pill"><i class="fa-solid fa-chart-line"></i> Analytics</span>
+                        <span class="skill-pill"><i class="fa-solid fa-laptop-code"></i> UI/UX</span>
+                        <span class="skill-pill"><i class="fa-solid fa-database"></i> MySQL</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="projects section">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Projects</span>
+                <h2>Featured work</h2>
+                <p class="section-subtitle">AI-powered apps, dashboards, and design experiments.</p>
+            </div>
+
+            <div class="project-filters" data-aos="fade-up" role="tablist" aria-label="Filter projects">
+                <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+                <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI / ML</button>
+                <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web</button>
+                <button class="filter-btn" data-filter="design" role="tab" aria-selected="false">Design</button>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card glass" data-category="ai" data-aos="fade-up">
+                    <div class="project-image project-image--ai">
+                        <span class="project-tag">AI / ML</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>StudyWise AI</h3>
+                        <p>AI-powered learning platform that explains wrong quiz answers and creates personalized learning paths.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>Streamlit</span><span>OpenAI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/vidhya2432/StudyWise-AI" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://github.com/vidhya2432/StudyWise-AI" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card glass" data-category="ai" data-aos="fade-up">
+                    <div class="project-image project-image--ai">
+                        <span class="project-tag">AI / ML</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Machine Learning</h3>
+                        <p>Machine Learning projects using Python and various libraries.</p>
+                        <div class="project-tech">
+                            <span>ML</span><span>Python</span><span>Libraries</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/vidhya2432/Machine_Learning" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://github.com/vidhya2432/Machine_Learning" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card glass" data-category="web" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image project-image--web">
+                        <span class="project-tag">Web App</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Expense Tracker</h3>
+                        <p>Smart expense management with analytics, reports, and visual dashboards for personal finance.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>SQLite</span><span>Charts</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/vidhya2432/Expense_Tracker" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://github.com/vidhya2432/Expense_Tracker" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card glass" data-category="ai" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image project-image--vision">
+                        <span class="project-tag">Computer Vision</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>EcoSort Vision</h3>
+                        <p>AI waste classification system using computer vision to identify recyclable materials in real time.</p>
+                        <div class="project-tech">
+                            <span>Python</span><span>OpenCV</span><span>TensorFlow</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/vidhya2432/EcoSort-Vision" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://github.com/vidhya2432/EcoSort-Vision" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card glass" data-category="design" data-aos="fade-up">
+                    <div class="project-image project-image--design">
+                        <span class="project-tag">UI/UX</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>FinFlow website</h3>
+                        <p>Modern fintech dashboard redesign with dark mode, data visualization, and accessible components.</p>
+                        <div class="project-tech">
+                            <span>Figma</span><span>Design System</span><span>Prototyping</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/vidhya2432/HTML-CSS" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://github.com/vidhya2432/HTML-CSS" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> Repo</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Experience & Education -->
+        <section id="experience" class="experience section">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Journey</span>
+                <h2>Experience &amp; education</h2>
+                <p class="section-subtitle">Internships, hackathons, and academic milestones.</p>
+            </div>
+
+            <div class="timeline">
+                <article class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass">
+                        <span class="timeline-date">2026</span>
+                        <h3>UI/UX Design Intern</h3>
+                        <h4>Cognifyz Technologies</h4>
+                        <p>Designed user interfaces, wireframes, and prototypes to improve web application experiences.</p>
+                    </div>
+                </article>
+
+                <article class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-marker timeline-marker--accent"></div>
+                    <div class="timeline-card glass">
+                        <span class="timeline-date">2026</span>
+                        <h3>2nd Prize — VIHANSA Hackathon</h3>
+                        <h4>Smart Waste Management</h4>
+                        <p>Built an AI-powered waste classification solution and secured second place among 50+ teams.</p>
+                    </div>
+                </article>
+
+                <article class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card glass">
+                        <span class="timeline-date">2024 — Present</span>
+                        <h3>B.Tech Artificial Intelligence &amp; Data Science</h3>
+                        <h4>KGiSL Institute of Technology</h4>
+                        <p>Pursuing AI &amp; DS with focus on machine learning, data engineering, and software development. CGPA: 8.37</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Certificates -->
+        <section id="certificates" class="certificates section">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Credentials</span>
+                <h2>Certifications</h2>
+                <p class="section-subtitle">Continuous learning across AI, cloud, and development.</p>
+            </div>
+
+            <div class="certificate-grid">
+                <article class="certificate-card glass" data-aos="zoom-in">
+                    <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+                    <h3>Google Data Analytics</h3>
+                    <p>Foundational data analysis, SQL, spreadsheets, and visualization.</p>
+                    <span class="cert-date">2025</span>
+                </article>
+                <article class="certificate-card glass" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="cert-icon"><i class="fa-brands fa-aws"></i></div>
+                    <h3>AWS Cloud Practitioner</h3>
+                    <p>Cloud fundamentals, security, pricing, and core AWS services.</p>
+                    <span class="cert-date">2025</span>
+                </article>
+                <article class="certificate-card glass" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="cert-icon"><i class="fa-solid fa-robot"></i></div>
+                    <h3>Machine Learning Specialization</h3>
+                    <p>Supervised learning, neural networks, and model evaluation.</p>
+                    <span class="cert-date">2024</span>
+                </article>
+                <article class="certificate-card glass" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="cert-icon"><i class="fa-brands fa-figma"></i></div>
+                    <h3>UI/UX Design Professional</h3>
+                    <p>User research, wireframing, prototyping, and design systems.</p>
+                    <span class="cert-date">2024</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- GitHub & LeetCode Stats -->
+        <section id="stats" class="dev-stats section">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Developer Stats</span>
+                <h2>GitHub &amp; LeetCode</h2>
+                <p class="section-subtitle">Live coding activity and problem-solving progress.</p>
+            </div>
+
+            <div class="dev-stats-grid">
+                <article class="dev-stat-card glass" data-aos="fade-up">
+                    <div class="dev-stat-header">
+                        <i class="fab fa-github"></i>
+                        <h3>GitHub</h3>
+                    </div>
+                    <ul class="dev-stat-list">
+                        <li><span>Repositories</span><strong id="ghRepos">—</strong></li>
+                        <li><span>Followers</span><strong id="ghFollowers">—</strong></li>
+                        <li><span>Contributions</span><strong id="ghContributions">—</strong></li>
+                    </ul>
+                    <a href="https://github.com/vidhya2432?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View Profile</a>
+                </article>
+
+                <article class="dev-stat-card glass" data-aos="fade-up" data-aos-delay="150">
+                    <div class="dev-stat-header">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>LeetCode</h3>
+                    </div>
+                    <ul class="dev-stat-list">
+                        <li><span>Problems Solved</span><strong id="lcSolved">150+</strong></li>
+                        <li><span>Easy</span><strong>60</strong></li>
+                        <li><span>Medium</span><strong>75</strong></li>
+                        <li><span>Hard</span><strong>15</strong></li>
+                    </ul>
+                    <a href="https://leetcode.com/u/Vidhya-24/" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View Profile</a>
+                </article>
+
+                <article class="dev-stat-card glass dev-stat-card--wide" data-aos="fade-up" data-aos-delay="300">
+                    <div class="dev-stat-header">
+                        <i class="fa-solid fa-trophy"></i>
+                        <h3>Achievements</h3>
+                    </div>
+                    <div class="achievement-chips">
+                        <span class="achievement-chip"><i class="fa-solid fa-medal"></i> VIHANSA Hackathon — 2nd Place</span>
+                        <span class="achievement-chip"><i class="fa-solid fa-star"></i> Top 10% — ML Course</span>
+                        <span class="achievement-chip"><i class="fa-solid fa-users"></i> Design Club Lead</span>
+                        <span class="achievement-chip"><i class="fa-solid fa-lightbulb"></i> 3 AI Projects Deployed</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact section">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Contact</span>
+                <h2>Let's build something together</h2>
+                <p class="section-subtitle">Open to internships, collaborations, and freelance projects.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Get in touch</h3>
+                    <p>Have a project in mind or want to connect? Send a message — I typically respond within 24 hours.</p>
+
+                    <ul class="contact-details">
+                        <li>
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            <div>
+                                <span>Email</span>
+                                <a href="mailto:vidhyamani24@gmail.com">vidhyamani24@gmail.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                            <div>
+                                <span>LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/vidhya-manikandan-1b0a953b0?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">linkedin.com/in/vidhya-manikandan-1b0a953b0</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fab fa-github" aria-hidden="true"></i>
+                            <div>
+                                <span>GitHub</span>
+                                <a href="https://github.com/vidhya2432?tab=repositories" target="_blank" rel="noopener noreferrer">github.com/vidhya2432</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            <div>
+                                <span>Location</span>
+                                <span>Tamil Nadu, India</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <form class="contact-form glass" id="contactForm" data-aos="fade-left" novalidate>
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required autocomplete="name">
+                        <span class="form-error" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required autocomplete="email">
+                        <span class="form-error" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project collaboration">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        <span class="form-error" id="messageError"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                        Send Message
+                    </button>
+                    <p class="form-success" id="formSuccess" hidden>Message sent successfully! I'll get back to you soon.</p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-bracket">&lt;/&gt;</span>
+                    <span>Vidhya.dev</span>
+                </a>
+                <p>AI &amp; Data Science Student · Frontend Developer · UI/UX Designer</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="footer-social">
+                <a href="https://github.com/vidhya2432?tab=repositories" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/vidhya-manikandan-1b0a953b0?utm_source=share_via&utm_content=profile&utm_medium=member_android" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://leetcode.com/u/Vidhya-24/" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Vidhya M. All rights reserved.</p>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top" hidden>
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/typing.js"></script>
+    <script src="js/scroll.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true, disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches });
+    </script>
+</body>
+
+</html>
